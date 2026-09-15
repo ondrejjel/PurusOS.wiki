@@ -129,7 +129,8 @@ Building these components directly provides practical experience with:
 The documentation is organized into several areas:
 
 * Introduction — project overview and design goals
-* Architecture — kernel and hardware architecture
+* [Architecture](https://github.com/ondrejjel/PurusOS/wiki/Architecture) — kernel and hardware architecture
+* Kernel Interface — close-up on the kernel–architecture relationship
 * Scheduler — scheduling implementation and behavior
 * Tasks — task lifecycle and task control structures
 * Context Switching — processor context and switching mechanism
